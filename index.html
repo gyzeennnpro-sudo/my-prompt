@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prompt Cards</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+</head>
+
+<body>
+    <div class="bg-grid"></div>
+    <main class="wrap">
+        <header>
+            <span class="eyebrow">Prompt Bank</span>
+            <h1 id="typing-text">Koleksi Prompt Siap Pakai</h1>
+            <p class="sub">Gunakan prompt berikut untuk ide konten, riset, atau otomasi kerja. Klik tombol salin untuk
+                langsung menyalin ke clipboard.</p>
+        </header>
+
+        <section class="cards">
+
+            <article class="card">
+                <span class="tag">Disk C: Cleaning</span>
+                <h3>Pembersih disk C:</h3>
+                <p>Gunakan AI yang bisa akses CLI untuk mencari file besar atau file sampah.
+                </p>
+                <div class="prompt" data-prompt>Disk C: saya masih penuh, tolong cari file besar lagi yang mungkin aku tidak pakai lagi, buat tabel list beberapa nomor, mungkin itu file sampah, atau file bekas updatean windows yang sudah tidak terpakai mungkin atau yang sudah lama tidak terpakai lagi. tunggu konfirmasi hapus dari saya, jangan langsung hapus!</div>
+                <div class="actions">
+                    <span class="meta">Prompt ID: MK-01</span>
+                    <button class="copy-btn" data-copy="MK-01">Salin Prompt</button>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer class="footer">© 2026 AlfariDev. All rights reserved.</footer>
+
+    <div class="toast" id="toast">Prompt tersalin ke clipboard.</div>
+    <script src="main.js"></script>
+</body>
+
+</html>
